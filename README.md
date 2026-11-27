@@ -23,7 +23,7 @@ My goal is to build 100 applications to improve my programming and software deve
 
 | # | Application | Status |
 |---|---|---|
-| 001 | Number Guessing Game | Not Started |
+| 001 | Number Guessing Game | Completed |
 
 ## 💡 About This Challenge
 
