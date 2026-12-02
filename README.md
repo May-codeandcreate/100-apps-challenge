@@ -24,6 +24,7 @@ My goal is to build 100 applications to improve my programming and software deve
 | # | Application | Status |
 |---|---|---|
 | 001 | Number Guessing Game | Completed |
+| 002 | calculater           | Completed |
 
 ## 💡 About This Challenge
 
