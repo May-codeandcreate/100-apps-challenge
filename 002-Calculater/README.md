@@ -27,7 +27,7 @@ This project started as a simple Python calculator. I wanted to make it more use
 ## 📁 Project Structure
 
 ```text
-002-Calculator/
+002-Calculater/
 │
 ├── shared/
 │   └── calculator.py
@@ -55,7 +55,7 @@ git clone https://github.com/May-codeandcreate/100-apps-challenge.git
 ### 2. Navigate to the project folder
 
 ```bash
-cd 100-apps-challenge/002-Calculator
+cd 100-apps-challenge/002-Calculater
 ```
 
 ### 3. Install Flask
